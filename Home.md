@@ -10,7 +10,6 @@
 4. Запустить его из терминала командой `java -classpath google-trello-app.jar ru.eltech.business.GoogleTrelloApplicationMain;`
 
 ## Для пользователей Windows
-java -jar ../HelloWorld/helloworld.jar
 1. Установить СУБД Mongo DB;
 2. Запустить Mongo DB командой `mongod`
 3. Скачать исполняемый файл google-trello-app.jar
