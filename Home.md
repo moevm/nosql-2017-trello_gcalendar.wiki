@@ -7,7 +7,7 @@
 1. Установить СУБД Mongo DB (можно сделать при помощи homebrew командой `brew mongodb`);
 2. Запустить сервер Mongo DB командой `mongod`
 3. Скачать исполняемый файл google-trello-app.jar
-4. Запустить его из терминала командой `java -classpath google-trello-app.jar ru.eltech.business.GoogleTrelloApplicationMain;`
+4. Запустить его из терминала командой `java -classpath google-trello-app.jar ru.eltech.business.GoogleTrelloApplicationMain [param1]  [param2] ...`
 
 ## Для пользователей Windows
 1. Установить СУБД Mongo DB;
